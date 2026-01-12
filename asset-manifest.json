@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/Patience-labour/Fashion-Layout/static/css/main.9ded9375.css",
+    "main.js": "/Patience-labour/Fashion-Layout/static/js/main.3fe5c7bd.js",
+    "static/media/header-img.png": "/Patience-labour/Fashion-Layout/static/media/header-img.5082c00ac2143f4620b1.png",
+    "static/media/vouchers-img.png": "/Patience-labour/Fashion-Layout/static/media/vouchers-img.26e52f3a7dd62aacaa54.png",
+    "static/media/01.jpg": "/Patience-labour/Fashion-Layout/static/media/01.d31298d48481b1902cb4.jpg",
+    "static/media/03.jpg": "/Patience-labour/Fashion-Layout/static/media/03.e6d5a1f4b26a4dad615e.jpg",
+    "static/media/02.jpg": "/Patience-labour/Fashion-Layout/static/media/02.1aca62faf554aa35c74e.jpg",
+    "static/media/Vector.svg": "/Patience-labour/Fashion-Layout/static/media/Vector.fa6ed5442940b2375841123db8c623be.svg",
+    "static/media/inst.svg": "/Patience-labour/Fashion-Layout/static/media/inst.732079676e1f1e8f5ab8d3607bb89ff5.svg",
+    "static/media/tw.svg": "/Patience-labour/Fashion-Layout/static/media/tw.28bd6c068f25e4ae67cd362b1da1f8d2.svg",
+    "static/media/in.svg": "/Patience-labour/Fashion-Layout/static/media/in.e36441e360ccd4bc3466cb67982a374d.svg",
+    "index.html": "/Patience-labour/Fashion-Layout/index.html",
+    "static/media/fb.svg": "/Patience-labour/Fashion-Layout/static/media/fb.4faf19d0bfe6a510d553b2e4528e5bf8.svg",
+    "static/media/yellow-fig.svg": "/Patience-labour/Fashion-Layout/static/media/yellow-fig.1cde02ab1a06cdaddfa4.svg",
+    "main.9ded9375.css.map": "/Patience-labour/Fashion-Layout/static/css/main.9ded9375.css.map",
+    "main.3fe5c7bd.js.map": "/Patience-labour/Fashion-Layout/static/js/main.3fe5c7bd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9ded9375.css",
+    "static/js/main.3fe5c7bd.js"
+  ]
+}
